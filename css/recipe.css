@@ -1,0 +1,135 @@
+/*
+   Name: [Your Name]
+   Section: [Your Section]
+   Assignment: CSSE 290 Homework 1 - Recipe Website
+   File: recipe.css
+   Description: Exact styling for Grandma's Lemon Meringue Pie page.
+   
+   EXTRA FEATURES COMPLETED:
+   1. Background image (silverware.jpg) repeating, fixed
+   2. Favicon (pie-icon.png)
+   3. Pie bullet (pie_bullet.png) for unordered lists
+   4. Wide headings (0.25em letter spacing)
+   5. Tight heading background (display: inline-block)
+*/
+
+/* EXTRA FEATURE 1: Background image repeating, fixed */
+body {
+  background-image: url('https://courses.rose-hulman.edu/class/css/csse290-WebProgramming/images/silverware.jpg');
+  background-repeat: repeat;
+  background-attachment: fixed;
+  background-color: white;
+  font-family: Georgia, Garamond, serif;
+  font-size: 11pt;
+  color: #404040;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+/* Headings - shared properties */
+h1, h2, h3, h4, h5, h6 {
+  color: #A4A400;
+  background-color: #F0F0F0;
+  font-family: 'Lucida Sans Unicode', Helvetica, Arial, sans-serif;
+  text-decoration: underline;
+  letter-spacing: 0.25em;  /* EXTRA FEATURE 4: Wide headings */
+}
+
+/* EXTRA FEATURE 5: Tight heading background - background only behind text */
+h1, h2, h3, h4, h5, h6 {
+  display: inline-block;
+  padding-right: 0.5em;
+}
+
+/* Main heading - centered, 22pt bold */
+h1 {
+  text-align: center;
+  font-size: 22pt;
+  font-weight: bold;
+  display: block;
+  background-color: #F0F0F0;
+}
+
+/* Other headings - left-aligned, 18pt normal font */
+h2 {
+  font-size: 18pt;
+  font-weight: normal;
+  text-align: left;
+}
+
+/* Links color */
+a {
+  color: #A4A400;
+}
+
+/* Abbreviations - tooltip on hover */
+abbr {
+  text-decoration: underline;
+  cursor: help;
+}
+
+/* EXTRA FEATURE 3: Custom bullet for unordered lists */
+ul {
+  list-style-image: url('https://courses.rose-hulman.edu/class/css/csse290-WebProgramming/images/pie_bullet.png');
+  list-style-position: outside;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  padding-left: 1.5em;
+}
+
+/* Ordered list styling - keep standard numbers but match font */
+ol {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  padding-left: 2em;
+}
+
+/* List items - consistent spacing */
+li {
+  margin-bottom: 0.25em;
+}
+
+/* Nested lists inside directions - maintain bullet style */
+li ul {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
+
+/* User comments - italic, indented, yellow background */
+.comment {
+  font-style: italic;
+  background-color: #FFFFA8;
+  margin-left: 2em;
+  margin-right: 2em;
+  padding: 1em;
+  margin-bottom: 1.5em;
+}
+
+/* Strong emphasis for direction step names (like "Preheat Oven") */
+ol > li strong {
+  font-weight: bold;
+}
+
+/* Preformatted copyright block - monospace, properly spaced */
+pre {
+  font-family: monospace;
+  font-size: 0.9em;
+}
+
+.copyright pre {
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Horizontal rule spacing */
+hr {
+  clear: both;
+  margin: 1.5em 0;
+}
+
+/* Optional: make the pie image look nice (not required by spec) */
+img {
+  border-radius: 4px;
+  max-width: 100%;
+  height: auto;
+}
